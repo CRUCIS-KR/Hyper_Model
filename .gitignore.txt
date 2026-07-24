@@ -1,0 +1,10 @@
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Oo]bj/
+UserSettings/
+MemoryCaptures/
+
+*.csproj
+*.sln
+*.user
