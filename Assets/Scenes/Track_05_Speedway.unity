@@ -770,6 +770,52 @@ MonoBehaviour:
   markerStartUVY: 0.83044434
   customPoints: []
   handleObject: {fileID: 0}
+--- !u!28 &58603576
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 10
+  m_Height: 2
+  m_CompleteImageSize: 112
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 4
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 112
+  _typelessdata: ffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffcc
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!114 &65698494
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53450,10 +53496,10 @@ MonoBehaviour:
   tmpPerpCP: {x: 0, y: 0, z: 0}
   tmpCP: {x: 0, y: 0, z: 0}
   splinePos: 0.001
-  camHeight: 5
+  camHeight: 10
   camSpeed: 50
   flyOverPoints: []
-  splinePosV3: {x: 0, y: 0, z: 0}
+  splinePosV3: {x: 159.1736, y: 23.069998, z: 384.40945}
   markerDistances:
   - 0
   - 72.868126
@@ -54755,6 +54801,98 @@ MonoBehaviour:
   markerStartUVY: 0.99057007
   customPoints: []
   handleObject: {fileID: 0}
+--- !u!28 &270078378
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 2
+  m_Height: 2
+  m_CompleteImageSize: 20
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 2
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 20
+  _typelessdata: 383838ff383838ff383838ff383838ff383838ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!28 &272128271
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 2
+  m_Height: 2
+  m_CompleteImageSize: 20
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 2
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 20
+  _typelessdata: 414141ff414141ff414141ff414141ff414141ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!114 &290476410
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54854,6 +54992,52 @@ MonoBehaviour:
   markerStartUVY: 0.47161865
   customPoints: []
   handleObject: {fileID: 0}
+--- !u!28 &349917376
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 2
+  m_Height: 2
+  m_CompleteImageSize: 20
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 2
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 20
+  _typelessdata: 4d4d4dff4d4d4dff4d4d4dff4d4d4dff4d4d4dff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!114 &355031156
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57131,125 +57315,125 @@ MonoBehaviour:
       TangentIn:
         x: -0
         y: -0
-        z: -11.416192
+        z: -11.4807625
       TangentOut:
         x: 0
         y: 0
-        z: 12.758831
+        z: 12.946583
       Rotation:
         value:
-          x: -0.001543689
-          y: -0.50324655
-          z: -0.00093344745
-          w: 0.86414105
+          x: -0.0015400834
+          y: -0.5160646
+          z: -0.00090006023
+          w: 0.85654783
     - Position:
-        x: -424.60968
-        y: 3.2800002
-        z: 33.055298
+        x: -426.5097
+        y: 3.2799997
+        z: 31.355316
       TangentIn:
         x: -0
         y: -0
-        z: -14.641324
+        z: -14.920183
       TangentOut:
         x: 0
         y: 0
-        z: 17.34242
+        z: 17.732384
       Rotation:
         value:
-          x: -0.0018272868
-          y: -0.44447154
-          z: -0.00079591275
-          w: 0.89579076
+          x: -0.00178678
+          y: -0.4673859
+          z: -0.0007185633
+          w: 0.8840513
     - Position:
-        x: -467.4097
-        y: 3.5080004
-        z: 70.655304
+        x: -472.0097
+        y: 3.5
+        z: 67.95529
       TangentIn:
         x: -0
         y: -0
-        z: -14.270976
+        z: -14.568074
       TangentOut:
         x: 0
         y: 0
-        z: 8.58994
+        z: 8.712062
       Rotation:
         value:
-          x: -0.0026093356
-          y: -0.410874
-          z: -0.0011260296
-          w: 0.91168773
+          x: -0.0026539834
+          y: -0.42904025
+          z: -0.0010722323
+          w: 0.90328085
     - Position:
-        x: -482.8297
+        x: -488.10968
         y: 3.6599998
-        z: 84.375275
+        z: 81.25531
       TangentIn:
         x: -0
         y: -0
-        z: -6.443552
+        z: -6.0451956
       TangentOut:
         x: 0
         y: 0
-        z: 5.826
+        z: 4.792335
       Rotation:
         value:
-          x: -0.0014494336
-          y: -0.48387706
-          z: -0.0014229651
-          w: 0.8751337
+          x: -0.0014531633
+          y: -0.5101525
+          z: -0.0013736885
+          w: 0.8600817
     - Position:
-        x: -498.4097
-        y: 3.6660004
-        z: 90.855316
+        x: -500.60968
+        y: 3.6599998
+        z: 85.25528
       TangentIn:
         x: -0
         y: -0
-        z: -5.198587
+        z: -4.180144
       TangentOut:
         x: 0
         y: 0
-        z: 4.9510655
+        z: 3.992762
       Rotation:
         value:
-          x: 0.0023331288
-          y: -0.682566
-          z: -0.0020798065
-          w: 0.73081714
+          x: 0.00232347
+          y: -0.6711751
+          z: -0.0020572627
+          w: 0.74129236
     - Position:
-        x: -513.2097
+        x: -512.5097
         y: 3.644
-        z: 86.95529
+        z: 83.92529
       TangentIn:
         x: -0
         y: -0
-        z: -5.1436152
+        z: -4.1393595
       TangentOut:
         x: 0
         y: 0
-        z: 5.399828
+        z: 4.7002263
       Rotation:
         value:
-          x: -0.0011127143
-          y: 0.8430764
-          z: 0.00066967367
-          w: -0.53779227
+          x: -0.0011079975
+          y: 0.8149435
+          z: 0.00069361395
+          w: -0.57953894
     - Position:
-        x: -527.0097
-        y: 3.6660004
-        z: 77.25531
+        x: -525.6097
+        y: 3.6599998
+        z: 75.75531
       TangentIn:
         x: -0
         y: -0
-        z: -5.9153366
+        z: -5.5463614
       TangentOut:
         x: 0
         y: 0
-        z: 6.569301
+        z: 6.4815063
       Rotation:
         value:
-          x: 0.0003455853
-          y: 0.8931262
-          z: 0.00027190463
-          w: -0.4498059
+          x: 0.00032969614
+          y: 0.8753778
+          z: 0.00027644186
+          w: -0.48343924
     - Position:
         x: -543.40967
         y: 3.6720004
@@ -57257,17 +57441,17 @@ MonoBehaviour:
       TangentIn:
         x: -0
         y: -0
-        z: -5.435713
+        z: -5.507802
       TangentOut:
         x: 0
         y: 0
-        z: 3.5346978
+        z: 3.557709
       Rotation:
         value:
-          x: 0.005361983
-          y: 0.87475276
-          z: -0.0031484778
-          w: -0.48452967
+          x: 0.005321166
+          y: 0.8627349
+          z: -0.0032172962
+          w: -0.50561816
     - Position:
         x: -551.3097
         y: 3.664
@@ -57329,53 +57513,53 @@ MonoBehaviour:
       TangentIn:
         x: -0
         y: -0
-        z: -3.244548
+        z: -3.3960717
       TangentOut:
         x: 0
         y: 0
-        z: 2.2447417
+        z: 2.478714
       Rotation:
         value:
-          x: -0.0019806987
-          y: -0.19864647
-          z: 0.02252655
-          w: 0.9798103
+          x: -0.002652053
+          y: -0.21803579
+          z: 0.022277284
+          w: 0.9756828
     - Position:
-        x: -595.5097
+        x: -596.0697
         y: 3.802
-        z: 105.75528
+        z: 106.405304
       TangentIn:
         x: -0
         y: -0
-        z: -1.8739593
+        z: -1.9490725
       TangentOut:
         x: 0
         y: 0
-        z: 2.9579608
+        z: 2.976956
       Rotation:
         value:
-          x: -0.013488943
-          y: 0.33626133
-          z: -0.044203043
-          w: 0.940634
+          x: -0.013184739
+          y: 0.32665572
+          z: -0.044294983
+          w: 0.9440128
     - Position:
-        x: -580.5097
-        y: 3.8320003
-        z: 108.25528
+        x: -580.3497
+        y: 3.8319998
+        z: 108.405304
       TangentIn:
         x: -0
         y: -0
-        z: -5.928264
+        z: -6.1243405
       TangentOut:
         x: 0
         y: 0
-        z: 8.397246
+        z: 8.475239
       Rotation:
         value:
-          x: -0.0013526769
-          y: 0.67247885
-          z: 0.0019334886
-          w: 0.74011254
+          x: -0.0013564286
+          y: 0.68047047
+          z: 0.0019028398
+          w: 0.7327718
     - Position:
         x: -550.0097
         y: 4.052
@@ -57383,17 +57567,17 @@ MonoBehaviour:
       TangentIn:
         x: -0
         y: -0
-        z: -9.665639
+        z: -9.625692
       TangentOut:
         x: 0
         y: 0
-        z: 8.793182
+        z: 8.780407
       Rotation:
         value:
-          x: -0.001210675
-          y: 0.6721179
-          z: 0.0014435275
-          w: 0.74044174
+          x: -0.0012194142
+          y: 0.67300665
+          z: 0.0014484323
+          w: 0.7396341
     - Position:
         x: -525.1097
         y: 4.0580006
@@ -59265,7 +59449,7 @@ Transform:
   m_GameObject: {fileID: 621031959}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 700.3097, y: 8, z: 427.8447}
+  m_LocalPosition: {x: 700.3097, y: 7, z: 427.8447}
   m_LocalScale: {x: 1, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -59491,52 +59675,6 @@ MonoBehaviour:
   markerStartUVY: 0.01838684
   customPoints: []
   handleObject: {fileID: 0}
---- !u!28 &628840582
-Texture2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 4
-  m_Width: 12
-  m_Height: 12
-  m_CompleteImageSize: 760
-  m_MipsStripped: 0
-  m_TextureFormat: 4
-  m_MipCount: 4
-  m_IsReadable: 1
-  m_IsPreProcessed: 0
-  m_IgnoreMipmapLimit: 1
-  m_MipmapLimitGroupName: 
-  m_StreamingMipmaps: 0
-  m_StreamingMipmapsPriority: 0
-  m_VTOnly: 0
-  m_AlphaIsTransparency: 0
-  m_ImageCount: 1
-  m_TextureDimension: 2
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 0
-    m_WrapV: 0
-    m_WrapW: 0
-  m_LightmapFormat: 0
-  m_ColorSpace: 1
-  m_PlatformBlob: 
-  image data: 760
-  _typelessdata: 0000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc0000000000000000000000000000000000000000ffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffcc0000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc000000000000000000000000000000000000000000000000000000007f7f7f667f7f7f66000000000000000000000000000000007f7f7f667f7f7f6600000000000000007f7f7f667f7f7f66bfbfbf99bfbfbf997f7f7f667f7f7f667f7f7f667f7f7f66bfbfbf99bfbfbf997f7f7f667f7f7f6600000000000000007f7f7f667f7f7f66000000000000000000000000000000007f7f7f667f7f7f660000000000000000000000007f7f7f66000000007f7f7f66bfbfbf997f7f7f66000000007f7f7f6600000000bfbfbf99
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
 --- !u!1 &646915387
 GameObject:
   m_ObjectHideFlags: 0
@@ -266718,52 +266856,6 @@ MonoBehaviour:
   markerStartUVY: 0.07501221
   customPoints: []
   handleObject: {fileID: 0}
---- !u!28 &718313881
-Texture2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 4
-  m_Width: 2
-  m_Height: 2
-  m_CompleteImageSize: 20
-  m_MipsStripped: 0
-  m_TextureFormat: 4
-  m_MipCount: 2
-  m_IsReadable: 1
-  m_IsPreProcessed: 0
-  m_IgnoreMipmapLimit: 1
-  m_MipmapLimitGroupName: 
-  m_StreamingMipmaps: 0
-  m_StreamingMipmapsPriority: 0
-  m_VTOnly: 0
-  m_AlphaIsTransparency: 0
-  m_ImageCount: 1
-  m_TextureDimension: 2
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 0
-    m_WrapV: 0
-    m_WrapW: 0
-  m_LightmapFormat: 0
-  m_ColorSpace: 1
-  m_PlatformBlob: 
-  image data: 20
-  _typelessdata: 383838ff383838ff383838ff383838ff383838ff
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
 --- !u!114 &718430428
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -266962,52 +267054,6 @@ MonoBehaviour:
   markerStartUVY: 0.10247803
   customPoints: []
   handleObject: {fileID: 0}
---- !u!28 &751631893
-Texture2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 4
-  m_Width: 2
-  m_Height: 2
-  m_CompleteImageSize: 20
-  m_MipsStripped: 0
-  m_TextureFormat: 4
-  m_MipCount: 2
-  m_IsReadable: 1
-  m_IsPreProcessed: 0
-  m_IgnoreMipmapLimit: 1
-  m_MipmapLimitGroupName: 
-  m_StreamingMipmaps: 0
-  m_StreamingMipmapsPriority: 0
-  m_VTOnly: 0
-  m_AlphaIsTransparency: 0
-  m_ImageCount: 1
-  m_TextureDimension: 2
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 0
-    m_WrapV: 0
-    m_WrapW: 0
-  m_LightmapFormat: 0
-  m_ColorSpace: 1
-  m_PlatformBlob: 
-  image data: 20
-  _typelessdata: 4d4d4dff4d4d4dff4d4d4dff4d4d4dff4d4d4dff
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
 --- !u!114 &767498722
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -273596,7 +273642,7 @@ MonoBehaviour:
   selectedRoadRightInnerOffset: 0
   selectedCrossingMaterial: 0
   crossingTextureInfoIndex: 0
-  handleSelection: 2
+  handleSelection: 1
   positionHandleSelection: 1
   markerDirXZ: 0
   markerDirXZInt: 0
@@ -273608,11 +273654,11 @@ MonoBehaviour:
   infoTexture: {fileID: 0}
   infoTexture2: {fileID: 0}
   infoTextures: []
-  plusSignTexture: {fileID: 628840582}
-  minSignTexture: {fileID: 1846292228}
-  signPostHeaderBG: {fileID: 718313881}
-  signPostListBG: {fileID: 1788557361}
-  signPostListSelBG: {fileID: 751631893}
+  plusSignTexture: {fileID: 1298998727}
+  minSignTexture: {fileID: 58603576}
+  signPostHeaderBG: {fileID: 270078378}
+  signPostListBG: {fileID: 272128271}
+  signPostListSelBG: {fileID: 349917376}
   editorSkin: 0
   showAllPrefabs: 1
   standardPrefabsFlag: 0
@@ -276630,6 +276676,52 @@ MonoBehaviour:
   markerStartUVY: 0.06188965
   customPoints: []
   handleObject: {fileID: 0}
+--- !u!28 &1298998727
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 12
+  m_Height: 12
+  m_CompleteImageSize: 760
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 4
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 760
+  _typelessdata: 0000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc0000000000000000000000000000000000000000ffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffcc0000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc000000000000000000000000000000000000000000000000000000007f7f7f667f7f7f66000000000000000000000000000000007f7f7f667f7f7f6600000000000000007f7f7f667f7f7f66bfbfbf99bfbfbf997f7f7f667f7f7f667f7f7f667f7f7f66bfbfbf99bfbfbf997f7f7f667f7f7f6600000000000000007f7f7f667f7f7f66000000000000000000000000000000007f7f7f667f7f7f660000000000000000000000007f7f7f66000000007f7f7f66bfbfbf997f7f7f66000000007f7f7f6600000000bfbfbf99
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!114 &1300817539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -285842,53 +285934,53 @@ MonoBehaviour:
       TangentIn:
         x: -0
         y: -0
-        z: -5.790982
+        z: -5.7909894
       TangentOut:
         x: 0
         y: 0
-        z: 4.907919
+        z: 4.907789
       Rotation:
         value:
-          x: 0.017113835
-          y: -0.2572209
-          z: -0.055206098
-          w: 0.9646227
+          x: 0.015072878
+          y: -0.25733638
+          z: -0.05575095
+          w: 0.96459454
     - Position:
         x: -628.02954
-        y: 2.7248914
+        y: 2.8400004
         z: 127.88129
       TangentIn:
         x: -0
         y: -0
-        z: -4.720205
+        z: -4.720089
       TangentOut:
         x: 0
         y: 0
-        z: 5.105801
+        z: 5.105819
       Rotation:
         value:
-          x: 0.006142655
-          y: -0.07471411
-          z: -0.05217246
-          w: 0.9958204
+          x: 0.0039460715
+          y: -0.07483294
+          z: -0.05233773
+          w: 0.99581385
     - Position:
         x: -627.52954
-        y: 2.7588913
+        y: 2.8799999
         z: 144.0813
       TangentIn:
         x: -0
         y: -0
-        z: -5.3227034
+        z: -5.3226857
       TangentOut:
         x: 0
         y: 0
-        z: 5.5748835
+        z: 5.5747523
       Rotation:
         value:
-          x: -0.01579086
-          y: 0.15059951
-          z: -0.083753735
-          w: 0.98491406
+          x: -0.014144151
+          y: 0.15074383
+          z: -0.08400646
+          w: 0.98489547
     - Position:
         x: -617.8295
         y: 2.9228914
@@ -285896,35 +285988,35 @@ MonoBehaviour:
       TangentIn:
         x: -0
         y: -0
-        z: -5.1579695
+        z: -5.1576653
       TangentOut:
         x: 0
         y: 0
-        z: 4.0830636
+        z: 4.082658
       Rotation:
         value:
-          x: -0.057607356
-          y: 0.36236113
-          z: -0.12856592
-          w: 0.9213288
+          x: -0.053395912
+          y: 0.36296976
+          z: -0.13023064
+          w: 0.92110896
     - Position:
         x: -608.9295
-        y: 3.104891
+        y: 2.9799998
         z: 165.68127
       TangentIn:
         x: -0
         y: -0
-        z: -4.0119486
+        z: -4.01176
       TangentOut:
         x: 0
         y: 0
-        z: 4.9170456
+        z: 4.917114
       Rotation:
         value:
-          x: -0.08252853
-          y: 0.52530795
-          z: -0.12539934
-          w: 0.8375653
+          x: -0.0817283
+          y: 0.525425
+          z: -0.12590232
+          w: 0.83749485
     - Position:
         x: -592.72955
         y: 3.044891
@@ -285932,17 +286024,17 @@ MonoBehaviour:
       TangentIn:
         x: -0
         y: -0
-        z: -6.193098
+        z: -6.193032
       TangentOut:
         x: 0
         y: 0
-        z: 7.8521924
+        z: 7.852103
       Rotation:
         value:
-          x: -0.062283166
-          y: 0.6551231
-          z: -0.07492073
-          w: 0.74921376
+          x: -0.06369161
+          y: 0.6549872
+          z: -0.07369046
+          w: 0.7493363
     - Position:
         x: -565.8295
         y: 2.882891
@@ -287786,7 +287878,7 @@ Transform:
   m_GameObject: {fileID: 1770862124}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 695.82947, y: 14.145544, z: 400.1187}
+  m_LocalPosition: {x: 695.82947, y: 13.5, z: 400.1187}
   m_LocalScale: {x: 1, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -288012,52 +288104,6 @@ MonoBehaviour:
   markerStartUVY: 0.46759033
   customPoints: []
   handleObject: {fileID: 0}
---- !u!28 &1788557361
-Texture2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 4
-  m_Width: 2
-  m_Height: 2
-  m_CompleteImageSize: 20
-  m_MipsStripped: 0
-  m_TextureFormat: 4
-  m_MipCount: 2
-  m_IsReadable: 1
-  m_IsPreProcessed: 0
-  m_IgnoreMipmapLimit: 1
-  m_MipmapLimitGroupName: 
-  m_StreamingMipmaps: 0
-  m_StreamingMipmapsPriority: 0
-  m_VTOnly: 0
-  m_AlphaIsTransparency: 0
-  m_ImageCount: 1
-  m_TextureDimension: 2
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 0
-    m_WrapV: 0
-    m_WrapW: 0
-  m_LightmapFormat: 0
-  m_ColorSpace: 1
-  m_PlatformBlob: 
-  image data: 20
-  _typelessdata: 414141ff414141ff414141ff414141ff414141ff
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
 --- !u!114 &1818971579
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -288256,52 +288302,6 @@ MonoBehaviour:
   markerStartUVY: 0.077804565
   customPoints: []
   handleObject: {fileID: 0}
---- !u!28 &1846292228
-Texture2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 4
-  m_Width: 10
-  m_Height: 2
-  m_CompleteImageSize: 112
-  m_MipsStripped: 0
-  m_TextureFormat: 4
-  m_MipCount: 4
-  m_IsReadable: 1
-  m_IsPreProcessed: 0
-  m_IgnoreMipmapLimit: 1
-  m_MipmapLimitGroupName: 
-  m_StreamingMipmaps: 0
-  m_StreamingMipmapsPriority: 0
-  m_VTOnly: 0
-  m_AlphaIsTransparency: 0
-  m_ImageCount: 1
-  m_TextureDimension: 2
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 0
-    m_WrapV: 0
-    m_WrapW: 0
-  m_LightmapFormat: 0
-  m_ColorSpace: 1
-  m_PlatformBlob: 
-  image data: 112
-  _typelessdata: ffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffcc
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
 --- !u!114 &1852938090
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -289941,19 +289941,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 877.7547
+      value: 924.6415
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 8.32
+      value: 1.44
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 572.2652
+      value: 478.65833
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7691493
+      value: -0.5601962
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalRotation.x
@@ -289961,7 +289961,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.63906914
+      value: 0.82835996
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalRotation.z
@@ -289973,7 +289973,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -79.445
+      value: -471.861
       objectReference: {fileID: 0}
     - target: {fileID: 2847849228210294417, guid: 797448042adbaee47ab46a9397c581f5, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
